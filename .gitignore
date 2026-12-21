@@ -89,3 +89,6 @@ Thumbs.db
 *.zip
 *.7z
 
+
+# migracao 2026-12: artefatos locais
+Projetos/13-I2S-Senoide/i2s-senoide/
